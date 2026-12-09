@@ -1,6 +1,6 @@
-# Java Estudos - Fundamentos, Tipos Primitivos, Operadores, Estruturas de Decisão, Laços de Repetição e Modularização
+# Java Estudos - Fundamentos, Tipos Primitivos, Operadores, Estruturas de Decisão, Laços de Repetição, Modularização e Manipulação de Strings
 
-Este repositório reúne meus estudos práticos em Java, utilizando o JDK 21. O foco é praticar os fundamentos da linguagem, compreender o funcionamento dos dados, aplicar operadores lógicos, dominar o fluxo de controle e modularizar o código através de métodos estáticos aplicados a cenários reais de negócio, mantendo boas práticas de organização e versionamento com Git.
+Este repositório reúne meus estudos práticos em Java, utilizando o JDK 21. O foco é praticar os fundamentos da linguagem, compreender o funcionamento dos dados, aplicar operadores lógicos, dominar o fluxo de controle, modularizar o código através de métodos estáticos e manipular cadeias de caracteres (`String`) aplicadas a cenários reais de negócio, mantendo boas práticas de organização e versionamento com Git.
 
 ## 📂 Exercícios Desenvolvidos
 
@@ -50,6 +50,12 @@ O projeto contém várias classes com exercícios práticos divididos por módul
 - **ConversorDeMedidas:** Utilitário modularizado para conversão de unidades (temperatura, distância e peso).
 - **ValidadorDeSenhas:** Serviço robusto de validação de regras de segurança combinando análise de caracteres e lógica booleana.
 - **CalculadoraDeFreteEComissao:** Sistema financeiro simulado com múltiplos parâmetros, tratamento de texto e regras de comissão.
+
+### 🔹 Manipulação de Strings
+- **ManipulacaoDeStringsExemplos:** Compêndio prático cobrindo criação, fatiamento (`substring`, `charAt`), limpeza (`trim`, `strip`), caixa alta/baixa, busca, substituição, `split`/`join` e `StringBuilder`.
+- **FormatadorDeCadastro:** Padronização de nome e e-mail com limpeza de espaços, contagem de caracteres e validação de estrutura.
+- **AnalisadorDeMensagem:** Análise e filtragem de texto com contagem de caracteres, busca de termos proibidos (`.contains()`) e mascaramento com `.replace()`.
+- **ProcessadorDeDadosCSV:** Extração e formatação de campos delimitados por ponto e vírgula utilizando `.split()`, `.trim()` e conversão de caixa.
 
 ## 🛠️ Tecnologias e Ferramentas
 
